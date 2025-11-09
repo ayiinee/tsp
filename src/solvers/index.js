@@ -2,7 +2,7 @@ import random from "./exhaustive/random.worker";
 import depthFirstSearch from "./exhaustive/depthFirstSearch.worker";
 import branchAndBoundOnCost from "./exhaustive/branchAndBoundOnCost.worker";
 import branchAndBoundOnCostAndCross from "./exhaustive/branchAndBoundOnCostAndCross.worker";
-
+import breadthFirstSearch from "./exhaustive/breadthFirstSearch.worker";
 import nearestNeighbor from "./heuristic-construction/nearestNeighbor.worker";
 import arbitraryInsertion from "./heuristic-construction/arbitraryInsertion.worker";
 import nearestInsertion from "./heuristic-construction/nearestInsertion.worker";
@@ -16,6 +16,7 @@ import twoOptReciprocalExchange from "./heuristic-improvement/twoOptReciprocalEx
 export default {
   random,
   depthFirstSearch,
+  breadthFirstSearch,
   branchAndBoundOnCost,
   branchAndBoundOnCostAndCross,
 
